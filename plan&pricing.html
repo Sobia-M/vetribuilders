@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Vetri Plan&Pricing</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+    <style>
+         *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+       
+        header{
+            background-color: #040837;
+            padding: 20px;
+           
+        }
+ 
+        nav{
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            /* position: sticky;
+            top: 0; */
+           
+        }
+ 
+       .nav-links a{
+        color: white;
+        text-decoration: none;
+       }
+ 
+ 
+       .nav-links{
+        list-style: none;
+        display: flex;
+        gap: 30px;
+       }
+ 
+       a{
+        color: white;
+        text-decoration: none;
+       }
+ 
+       .btn{
+        background-color: orange;
+        /* color: black; */
+        padding: 10px;
+        border-radius: 5px;
+       }
+       
+
+       .logoimg{
+        width: 20%;
+       }
+
+       /* banner section */
+
+       .banner img{
+            height: 750px;
+            width: 100%;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+       }
+         
+       .design-packages {
+  text-align: center;
+  padding: 80px 60px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.design-packages h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.design-packages h2 span {
+  color: #f5b600; /* Golden color */
+}
+
+.design-packages p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #333;
+  max-width: 900px;
+  margin: 0 auto 50px;
+}
+
+.package-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 35px;
+  border-radius: 6px;
+  font-weight: 700;
+  text-decoration: none;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.btn.basic {
+  background-color: #0a0532;
+  color: #fff;
+}
+
+.btn.standard {
+  background-color: #0a0532;
+}
+
+.btn.premium {
+  background-color: #0a0532;
+}
+
+.btn:hover {
+  /* transform: translateY(-3px); */
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    background-color: #f5b600;
+}
+
+
+/* basic package section */
+/* .basicpackage-section{
+    padding: 20px;
+    margin: 20px;
+} */
+
+.package-banner{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.basic-package{
+    display: grid;
+    grid-template-columns: repeat(2,2fr);
+    justify-content: center;
+    align-items: center;
+    margin-left: 350px;
+    margin: 5px 500px;
+}
+       /* footer section */
+       footer{
+            background-color: #040837;
+            padding: 20px 60px;
+           
+       }
+       
+       .footer-section{
+/*            
+            display: flex;
+            justify-content: space-around;
+            align-items: center; */
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            justify-content: center;
+            align-items: center;
+            margin: 82px;
+            line-height: 2rem;
+       }
+
+       .footer1{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+       }
+       .footer1 img{
+            width: 150px;
+            
+       }
+       .footer1 p{
+            font-size: 20px;
+            color: white;
+       }
+
+       .footer1 .social-icons{
+            height: 40px;
+            width: 40px;
+            margin: 20px 8px 0px 0px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            margin: 10px;
+
+       }
+
+       .footer2 h4{
+            font-size: 26px;
+            color: #F7C843;
+            margin: 50px 0px 10px 0px;
+            
+       }
+
+       .footer2 li{
+            list-style: none;
+            margin-bottom: 8px;
+            font-size: 20px;
+       }
+
+       .footer3 h4{
+            font-size: 26px;
+            color: #F7C843;
+            margin: 50px 0px 10px 0px;
+            
+       }
+
+       .footer3 li{
+            list-style: none;
+            margin-bottom: 8px;
+            font-size: 20px;
+       }
+
+       .footer3 i{
+            color: #F7C843;
+            size: 20px 20px;
+       }
+
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <!-- <a href="">Logo</a> -->
+              <a href="index.html"><img src="images/logo.jpg" class="logoimg"></a>
+ 
+ 
+            <ul class="nav-links">
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="plan&pricing.html">Plan&Pricing</a></li>
+                <li><a href="project.html">Projects</a></li>
+                <li><a href="#"class="btn">Enquiry</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section>
+        <div class="banner">
+            <img src="images/consult.jpeg" alt="consult">
+        </div>
+    </section>
+
+     <section class="design-packages">
+    <h2>Choose Your <span>Design</span> Packages</h2>
+    <p>
+      Our Design Package feature allows you to select a construction design plan that best fits your vision and budget.
+      Whether you need a Basic, Standard, or Premium package, we offer tailored solutions with detailed architectural layouts,
+      3D renderings, and expert consultations. Simplify your construction journey with a design package that meets your needs!
+    </p>
+
+    <div class="package-buttons">
+      <a href="#" class="btn basic">Basic Package</a>
+      <a href="#" class="btn standard">Standard Package</a>
+      <a href="#" class="btn premium">Premium Package</a>
+    </div>
+  </section>
+
+  <section class="basicpackage-section">
+    <div class="package-banner">
+        <img src="images/basicprice-banner.png" alt="basicpay">
+    </div>
+    <div class="basic-package">
+        <img src="images/basicplan-package1.png" alt="">
+        <img src="images/basicplan-package2.png" alt="">
+        <img src="images/basicplan-package3.png" alt="">
+        <img src="images/basicplan-package4.png" alt="">
+    </div>
+
+  </section>
+
+     <footer>
+        <div class="footer-section">
+            <div class="footer1">
+                <img src="images/logo.jpg">
+                <p>
+                    Nagercoil Builders offering a range of services from residential and commercial building to interior design and renovation
+                </p>
+
+                <div class="social-icons">
+                    <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.youtube.com" target="_blank"><i class="fab fa-youtube"></i></a>
+                    <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                </div>
+
+            </div>
+
+
+            <div class="footer2">
+                <h4>Categories</h4>
+                <ul>
+                       <li><a href="about.html">About us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="plan&pricing.html">Plans and Pricing</a></li>
+                    <li><a href="project.html">Projects</a></li>
+                </ul>
+            </div>
+
+
+            <div class="footer3">
+                <h4>Contact Us</h4>
+                <ul>
+                    <li><a href="tel:+919597751076"><i class='bx bx-phone'></i> +91 9597751076</a></li>
+                    <li><a href="https://nagercoilbuilders.com/consulting.html#"><i class='bx bxs-envelope' ></i> nagercoilbuilders2@gmail.com</a></li>
+                    <li><a href="https://nagercoilbuilders.com/index.html"><i class='bx bx-world'></i> www.nagercoilbuilders.com</a></li>
+                    <li><a href="https://nagercoilbuilders.com/consulting.html#"><i class='bx bxs-map'></i> 4/26A Adaikalapattinam, Pavoorchatram</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

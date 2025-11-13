@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quick Enquiry Popup</title>
+  <link rel="stylesheet" href="style.css">
+  <style>* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f8f8f8;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+/*  */
+
+/* Popup Box */
+.popup-box {
+  display: flex;
+  width: 900px;
+  max-width: 95%;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Close Button */
+.close-btn {
+  position: absolute;
+  right: 20px;
+  top: 10px;
+  font-size: 28px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Left Section */
+.popup-left {
+  width: 40%;
+  background: #ffefb0;
+  padding: 60px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+.popup-left h2 {
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+}
+
+.popup-left h2 span {
+  color: #f5b600;
+}
+
+.popup-left p {
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 25px;
+}
+
+.popup-left img {
+  width: 80%;
+  margin: 0 auto;
+}
+
+/* Right Section */
+.popup-right {
+  width: 60%;
+  padding: 50px 40px;
+  text-align: left;
+}
+
+.popup-right h2 {
+  font-size: 1.7rem;
+  margin-bottom: 20px;
+}
+
+.popup-right h2 span {
+  color: #f5b600;
+}
+
+form label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 5px;
+  font-size: 0.95rem;
+}
+
+form input,
+form select,
+form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 18px;
+  border: 1px solid #f5b600;
+  border-radius: 5px;
+  outline: none;
+}
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+  border-color: #0a0532;
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.submit-btn {
+  width: 100%;
+  background: #f5b600;
+  color: #000;
+  font-weight: 600;
+  border: none;
+  padding: 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submit-btn:hover {
+  background: #0a0532;
+  color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .popup-box {
+    flex-direction: column;
+    width: 90%;
+  }
+
+  .popup-left, .popup-right {
+    width: 100%;
+  }
+
+  .popup-left {
+    padding: 40px 20px;
+  }
+
+  .popup-right {
+    padding: 30px 20px;
+  }
+}
+</style>
+</head>
+<body>
+
+  <!-- <button class="enquiry-btn" onclick="openPopup()">Enquiry</button> -->
+
+  <!-- Popup Overlay -->
+  <div class="popup-overlay" id="popup">
+    <div class="popup-box">
+      <span class="close-btn" onclick="closePopup()">&times;</span>
+
+      <div class="popup-left">
+        <h2>Do you have a <span>Questions?</span></h2>
+        <p>Serving the greater Seattle area beyond. For more information on our services, or to inquire about a future project, give us a call!</p>
+        <img src="images/enquiry.png" alt="Contact Illustration">
+      </div>
+
+      <div class="popup-right">
+        <h2>Quick <span>Enquiry</span></h2>
+        <form>
+          <label>Full Name</label>
+          <input type="text" placeholder="Enter Your Name" required>
+
+          <label>Email Address</label>
+          <input type="email" placeholder="Enter Your Email" required>
+
+          <label>Phone Number</label>
+          <input type="tel" placeholder="Enter Phone Number" required>
+
+          <label>Select Services</label>
+          <select required>
+            <option>Services</option>
+            <option>Interior Design</option>
+            <option>Construction</option>
+            <option>3D Design</option>
+          </select>
+
+          <label>Your Message</label>
+          <textarea placeholder="Your Message" rows="4"></textarea>
+
+          <div class="check">
+            <input  type="checkbox" required>
+            <label >I'm not a robot</label>
+          </div>
+
+          <button type="submit" class="submit-btn">Submit</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+
+</body>
+</html>

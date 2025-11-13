@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Vetri Painting Works</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+    <style>
+         *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            background-color: #f5f5e0;
+        }
+        header{
+            background-color: #040837;
+            padding: 20px;
+           
+        }
+ 
+        nav{
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            /* position: sticky;
+            top: 0; */
+           
+        }
+ 
+       .nav-links a{
+        color: white;
+        text-decoration: none;
+       }
+ 
+ 
+       .nav-links{
+        list-style: none;
+        display: flex;
+        gap: 30px;
+       }
+ 
+       a{
+        color: white;
+        text-decoration: none;
+       }
+ 
+       .btn{
+        background-color: orange;
+        /* color: black; */
+        padding: 10px;
+        border-radius: 5px;
+       }
+       
+
+       .logoimg{
+        width: 20%;
+       }
+
+       /* banner section */
+
+       .banner img{
+            height: 750px;
+            width: 100%;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+       }
+
+       /* box section */
+
+       .box{
+        height: 50vp;
+        width: auto;
+        margin: 0 82px;
+        padding: 40px 20px;
+        /* background-color: #f6f6bf; */
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+        gap: 10px;
+        justify-content: space-around;
+        align-items:center;
+       }
+      
+
+        .box-content h1{
+            
+            font-size: 30px;
+            margin-bottom: 30px;
+       }
+       .box-content span{
+        color: #F7C843;
+       }
+       
+       .box-content p{
+            font-size: 18px;
+
+       }
+
+       
+       /* footer section */
+       footer{
+            background-color: #040837;
+            padding: 20px 60px;
+           
+       }
+       
+       .footer-section{
+/*            
+            display: flex;
+            justify-content: space-around;
+            align-items: center; */
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            justify-content: center;
+            align-items: center;
+            margin: 82px;
+            line-height: 2rem;
+       }
+
+       .footer1{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+       }
+       .footer1 img{
+            width: 150px;
+            
+       }
+       .footer1 p{
+            font-size: 20px;
+            color: white;
+       }
+
+       .footer1 .social-icons{
+            height: 40px;
+            width: 40px;
+            margin: 20px 8px 0px 0px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            margin: 10px;
+
+       }
+
+       .footer2 h4{
+            font-size: 26px;
+            color: #F7C843;
+            margin: 50px 0px 10px 0px;
+            
+       }
+
+       .footer2 li{
+            list-style: none;
+            margin-bottom: 8px;
+            font-size: 20px;
+       }
+
+       .footer3 h4{
+            font-size: 26px;
+            color: #F7C843;
+            margin: 50px 0px 10px 0px;
+            
+       }
+
+       .footer3 li{
+            list-style: none;
+            margin-bottom: 8px;
+            font-size: 20px;
+       }
+
+       .footer3 i{
+            color: #F7C843;
+            size: 20px 20px;
+       }
+
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <!-- <a href="">Logo</a> -->
+             <a href="index.html"><img src="images/logo.jpg" class="logoimg"></a>
+ 
+ 
+            <ul class="nav-links">
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="plan&pricing.html">Plan&Pricing</a></li>
+                <li><a href="project.html">Projects</a></li>
+                <li><a href="#"class="btn">Enquiry</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section>
+        <div class="banner">
+            <img src="images/painting-work.png" alt="consult">
+        </div>
+    </section>
+    <section>
+        <div class="box">
+            <div class="box-content">
+                <h1><span>Painting</span> Work</h1>
+                <p>Painting is a form of visual art that involves applying pigment to a surface, such as canvas, wood, or paper, 
+                    to create expressive images or designs. It has been a means of human expression for centuries,
+                     evolving through different styles and techniques. From traditional oil and watercolor paintings to modern abstract works, 
+                     painting allows artists to convey emotions, ideas, and stories. 
+                    It serves as both an aesthetic pursuit and a way to explore the world, offering a timeless medium for creativity and personal reflection.
+                </p>
+            </div>
+
+            <div class="box-image">
+                <img src="images/box-painting.png">
+            </div>
+        </div>
+
+    </section>
+
+    <footer>
+        <div class="footer-section">
+            <div class="footer1">
+                <img src="images/logo.jpg">
+                <p>
+                    Nagercoil Builders offering a range of services from residential and commercial building to interior design and renovation
+                </p>
+
+                <div class="social-icons">
+                    <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.youtube.com" target="_blank"><i class="fab fa-youtube"></i></a>
+                    <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                </div>
+
+            </div>
+
+
+            <div class="footer2">
+                <h4>Categories</h4>
+                <ul>
+                     <li><a href="about.html">About us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="plan&pricing.html">Plans and Pricing</a></li>
+                    <li><a href="project.html">Projects</a></li>
+                </ul>
+            </div>
+
+
+            <div class="footer3">
+                <h4>Contact Us</h4>
+                <ul>
+                    <li><a href="tel:+919597751076"><i class='bx bx-phone'></i> +91 9597751076</a></li>
+                    <li><a href="https://nagercoilbuilders.com/consulting.html#"><i class='bx bxs-envelope' ></i> nagercoilbuilders2@gmail.com</a></li>
+                    <li><a href="https://nagercoilbuilders.com/index.html"><i class='bx bx-world'></i> www.nagercoilbuilders.com</a></li>
+                    <li><a href="https://nagercoilbuilders.com/consulting.html#"><i class='bx bxs-map'></i> 4/26A Adaikalapattinam, Pavoorchatram</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

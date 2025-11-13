@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Vetri Project</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+    <style>
+         *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        /* body{
+            background-color: #f5f5e0;
+        } */
+        header{
+            background-color: #040837;
+            padding: 20px;
+           
+        }
+ 
+        nav{
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            /* position: sticky;
+            top: 0; */
+           
+        }
+ 
+       .nav-links a{
+        color: white;
+        text-decoration: none;
+       }
+ 
+ 
+       .nav-links{
+        list-style: none;
+        display: flex;
+        gap: 30px;
+       }
+ 
+       a{
+        color: white;
+        text-decoration: none;
+       }
+ 
+       .btn{
+        background-color: orange;
+        /* color: black; */
+        padding: 10px;
+        border-radius: 5px;
+       }
+       
+
+       .logoimg{
+        width: 20%;
+       }
+
+       /* banner section */
+
+       .banner img{
+            height: 750px;
+            width: 100%;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+       }
+
+       .milestones-section {
+  text-align: center;
+  padding: 60px 40px;
+}
+
+.milestones-section h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+.milestones-section h2 span {
+  color: #f5b600;
+}
+
+.milestones-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 25px;
+  justify-content: center;
+}
+
+.milestones-grid img {
+  width: 100%;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  object-fit: center;
+  aspect-ratio: 1 / 1;
+}
+
+.milestones-grid img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+}
+
+          
+       /* footer section */
+       footer{
+            background-color: #040837;
+            padding: 20px 60px;
+           
+       }
+       
+       .footer-section{
+/*            
+            display: flex;
+            justify-content: space-around;
+            align-items: center; */
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            justify-content: center;
+            align-items: center;
+            margin: 82px;
+            line-height: 2rem;
+       }
+
+       .footer1{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+       }
+       .footer1 img{
+            width: 150px;
+            
+       }
+       .footer1 p{
+            font-size: 20px;
+            color: white;
+       }
+
+       .footer1 .social-icons{
+            height: 40px;
+            width: 40px;
+            margin: 20px 8px 0px 0px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            margin: 10px;
+
+       }
+
+       .footer2 h4{
+            font-size: 26px;
+            color: #F7C843;
+            margin: 50px 0px 10px 0px;
+            
+       }
+
+       .footer2 li{
+            list-style: none;
+            margin-bottom: 8px;
+            font-size: 20px;
+       }
+
+       .footer3 h4{
+            font-size: 26px;
+            color: #F7C843;
+            margin: 50px 0px 10px 0px;
+            
+       }
+
+       .footer3 li{
+            list-style: none;
+            margin-bottom: 8px;
+            font-size: 20px;
+       }
+
+       .footer3 i{
+            color: #F7C843;
+            size: 20px 20px;
+       }
+
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <!-- <a href="">Logo</a> -->
+              <a href="index.html"><img src="images/logo.jpg" class="logoimg"></a>
+ 
+ 
+            <ul class="nav-links">
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="plan&pricing.html">Plan&Pricing</a></li>
+                <li><a href="project.html">Projects</a></li>
+                <li><a href="enquiry.html"class="btn">Enquiry</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section>
+        <div class="banner">
+            <img src="images/project.png" alt="consult">
+        </div>
+    </section>
+
+    <section class="milestones-section">
+    <h2>Our <span>Milestones</span></h2>
+    <div class="milestones-grid">
+      <!-- 25 images -->
+      <img src="images/p1.png" alt="Milestone 1">
+      <img src="images/p2.png" alt="Milestone 2">
+      <img src="images/p3.png" alt="Milestone 3">
+      <img src="images/p4.png" alt="Milestone 4">
+      <img src="images/p5.png" alt="Milestone 5">
+      <img src="images/p6.png" alt="Milestone 6">
+      <img src="images/p7.png" alt="Milestone 7">
+      <img src="images/p8.png" alt="Milestone 8">
+      <img src="images/p9.png" alt="Milestone 9">
+      <img src="images/p10.png" alt="Milestone 10">
+      <img src="images/p11.png" alt="Milestone 11">
+      <img src="images/p12.png" alt="Milestone 12">
+      <img src="images/p13.png" alt="Milestone 13">
+      <img src="images/p14.png" alt="Milestone 14">
+      <img src="images/p15.png" alt="Milestone 15">
+      <img src="images/p16.png" alt="Milestone 16">
+      <img src="images/p17.png" alt="Milestone 17">
+      <img src="images/p18.png" alt="Milestone 18">
+      <img src="images/p19.png" alt="Milestone 19">
+      <img src="images/p20.png" alt="Milestone 20">
+      <img src="images/p21.png" alt="Milestone 21">
+      <img src="images/p22.png" alt="Milestone 22">
+      <img src="images/p23.png" alt="Milestone 23">
+      <img src="images/p24.png" alt="Milestone 24">
+      <img src="images/p25.png" alt="Milestone 25">
+    </div>
+  </section>
+
+     <footer>
+        <div class="footer-section">
+            <div class="footer1">
+                <img src="images/logo.jpg">
+                <p>
+                    Nagercoil Builders offering a range of services from residential and commercial building to interior design and renovation
+                </p>
+
+                <div class="social-icons">
+                    <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.youtube.com" target="_blank"><i class="fab fa-youtube"></i></a>
+                    <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                </div>
+
+            </div>
+
+
+            <div class="footer2">
+                <h4>Categories</h4>
+                <ul>
+                       <li><a href="about.html">About us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="plan&pricing.html">Plans and Pricing</a></li>
+                    <li><a href="project.html">Projects</a></li>
+                </ul>
+            </div>
+
+
+            <div class="footer3">
+                <h4>Contact Us</h4>
+                <ul>
+                    <li><a href="tel:+919597751076"><i class='bx bx-phone'></i> +91 9597751076</a></li>
+                    <li><a href="https://nagercoilbuilders.com/consulting.html#"><i class='bx bxs-envelope' ></i> nagercoilbuilders2@gmail.com</a></li>
+                    <li><a href="https://nagercoilbuilders.com/index.html"><i class='bx bx-world'></i> www.nagercoilbuilders.com</a></li>
+                    <li><a href="https://nagercoilbuilders.com/consulting.html#"><i class='bx bxs-map'></i> 4/26A Adaikalapattinam, Pavoorchatram</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
